@@ -1,0 +1,349 @@
+body {
+    margin: 0;
+    font-family: 'Montserrat', Arial, sans-serif;
+    background: #f9f6f2;
+    color: #3a3a3a;
+}
+
+section {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.hero {
+    background: linear-gradient(120deg, #f7b731 60%, #fd9644 100%);
+    color: #fff;
+    padding: 60px 0 40px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-content {
+    max-width: 700px;
+    margin: auto;
+    text-align: left;
+    position: relative;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    font-weight: bold;
+    margin-bottom: 18px;
+    letter-spacing: 2px;
+    font-family: 'Montserrat', Arial, sans-serif;
+}
+
+.hero p {
+    font-size: 1.4rem;
+    margin-bottom: 28px;
+    font-family: 'Montserrat', Arial, sans-serif;
+}
+
+#hero-btn {
+    background: #c6ff00;
+    color: #222;
+    border: none;
+    padding: 18px 36px;
+    font-size: 1.1rem;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-bottom: 24px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    transition: background 0.2s;
+}
+
+#hero-btn:hover {
+    background: #b2ff59;
+}
+
+.cards {
+    margin-bottom: 18px;
+}
+
+.book-img {
+    width: 140px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+}
+
+.payments {
+    margin-top: 18px;
+}
+
+.pay-icon {
+    width: 38px;
+    margin-right: 10px;
+    vertical-align: middle;
+}
+
+.topics {
+    display: flex;
+    background: #f7cac9;
+    padding: 60px 0;
+    min-height: 320px;
+    align-items: center;
+    justify-content: center;
+}
+
+.topics-img {
+    flex: 0 0 220px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-left: 5vw;
+    padding-right: 2vw;
+}
+
+.circle-img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.10);
+    border: 6px solid #f7b731;
+    background: #fff;
+}
+
+.topics-content {
+    flex: 1;
+    padding-right: 8vw;
+    max-width: 600px;
+}
+
+.topics-content h2 {
+    font-size: 2.1rem;
+    margin-bottom: 22px;
+    color: #fd9644;
+}
+
+.topics-content ul {
+    list-style: disc inside;
+    font-size: 1.1rem;
+    color: #3a3a3a;
+    padding-left: 0;
+}
+
+.topics-content li {
+    margin-bottom: 18px;
+}
+
+.promo {
+    background: linear-gradient(120deg, #fffde7 60%, #f0f4c3 100%);
+    padding: 60px 0;
+    text-align: center;
+}
+
+.promo-content h2 {
+    font-size: 2rem;
+    color: #d84315;
+    margin-bottom: 12px;
+    font-family: 'Montserrat', Arial, sans-serif;
+}
+
+.promo-content .alert {
+    color: #d84315;
+    font-weight: bold;
+    font-size: 1.2rem;
+    margin-bottom: 18px;
+}
+
+.price-box {
+    margin-bottom: 22px;
+}
+
+.old-price {
+    text-decoration: line-through;
+    color: #888;
+    font-size: 1.3rem;
+    margin-right: 18px;
+}
+
+.new-price {
+    color: #388e3c;
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.promo-btn {
+    background: #c6ff00;
+    color: #222;
+    border: none;
+    padding: 16px 32px;
+    font-size: 1.1rem;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    transition: background 0.2s;
+}
+
+.promo-btn:hover {
+    background: #b2ff59;
+}
+
+.contact {
+    background: #e3f2fd;
+    padding: 60px 0;
+    text-align: center;
+}
+
+.contact-content {
+    max-width: 500px;
+    margin: auto;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+    padding: 36px 24px;
+}
+
+.contact-content h2 {
+    color: #1976d2;
+    font-size: 2rem;
+    margin-bottom: 22px;
+    font-family: 'Montserrat', Arial, sans-serif;
+}
+
+.contact-content form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.contact-content label {
+    font-weight: 500;
+    color: #1976d2;
+    font-size: 1rem;
+}
+
+.contact-content input,
+.contact-content textarea {
+    padding: 10px;
+    border: 1px solid #90caf9;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-family: 'Montserrat', Arial, sans-serif;
+}
+
+.contact-content button[type="submit"] {
+    background: #1976d2;
+    color: #fff;
+    border: none;
+    padding: 12px 0;
+    border-radius: 6px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 8px;
+    transition: background 0.2s;
+}
+
+.contact-content button[type="submit"]:hover {
+    background: #1565c0;
+}
+
+.contact-info {
+    font-size: 1rem;
+    color: #1976d2;
+}
+
+.contact-info a {
+    color: #388e3c;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Responsivo para telas menores */
+@media (max-width: 900px) {
+    .topics {
+        flex-direction: column;
+        padding-left: 0;
+        min-height: unset;
+    }
+    .topics-img {
+        padding: 0;
+        margin-bottom: 18px;
+        justify-content: center;
+    }
+    .circle-img {
+        width: 120px;
+        height: 120px;
+    }
+    .topics-content {
+        padding: 0 5vw;
+        max-width: 100%;
+    }
+    .hero-content {
+        max-width: 95vw;
+        text-align: center;
+    }
+    .hero h1 {
+        font-size: 2.2rem;
+    }
+    .hero p {
+        font-size: 1.1rem;
+    }
+    #hero-btn {
+        padding: 14px 22px;
+        font-size: 1rem;
+    }
+    .book-img {
+        width: 100px;
+    }
+    .pay-icon {
+        width: 28px;
+        margin-right: 6px;
+    }
+    .promo-content h2,
+    .contact-content h2,
+    .topics-content h2 {
+        font-size: 1.3rem;
+    }
+    .promo-content .alert {
+        font-size: 1rem;
+    }
+    .price-box .old-price,
+    .price-box .new-price {
+        font-size: 1rem;
+    }
+    .promo-btn {
+        padding: 12px 18px;
+        font-size: 1rem;
+    }
+    .contact-content {
+        padding: 18px 8px;
+        max-width: 98vw;
+    }
+    .contact-content form {
+        gap: 8px;
+    }
+}
+
+@media (max-width: 600px) {
+    .hero {
+        padding: 32px 0 24px 0;
+    }
+    .promo,
+    .topics,
+    .contact {
+        padding: 32px 0;
+    }
+    .hero-content {
+        padding: 0 8px;
+    }
+    .topics-img {
+        margin-bottom: 12px;
+    }
+    .circle-img {
+        width: 90px;
+        height: 90px;
+    }
+    .topics-content {
+        padding: 0 4vw;
+    }
+    .contact-content {
+        padding: 12px 2vw;
+    }
+}

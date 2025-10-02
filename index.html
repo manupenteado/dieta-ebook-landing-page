@@ -3,46 +3,81 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Site em Construção</title>
-    <style>
-        body {
-            background: #f7f7f7;
-            color: #333;
-            font-family: Arial, sans-serif;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            height: 100vh;
-            margin: 0;
-        }
-        .container {
-            text-align: center;
-            padding: 40px 20px;
-            background: #fff;
-            border-radius: 12px;
-            box-shadow: 0 2px 8px rgba(0,0,0,0.08);
-        }
-        h1 {
-            font-size: 2.2rem;
-            margin-bottom: 16px;
-        }
-        p {
-            font-size: 1.1rem;
-            margin-bottom: 8px;
-        }
-        .emoji {
-            font-size: 3rem;
-            margin-bottom: 16px;
-        }
-    </style>
+    <title>Dieta Infantil - Em Construção</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="container">
-        <div class="emoji">🚧</div>
-        <h1>Site em Construção</h1>
-        <p>Estamos trabalhando para trazer novidades em breve.</p>
-        <p>Volte novamente mais tarde!</p>
-    </div>
+    <!-- Sessão 1: Topo -->
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <h1>DESPARASITAÇÃO INFANTIL</h1>
+            <p>O guia essencial para quem está dando os primeiros passos na saúde dos pequenos!</p>
+            <button id="hero-btn">QUERO TER ACESSO AO GUIA</button>
+            <div class="cards">
+                <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=400&q=80" alt="Livro Dieta" class="book-img">
+            </div>
+            <div class="payments">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/0/04/Visa.svg" alt="Visa" class="pay-icon">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/Mastercard_2019_logo.svg" alt="Mastercard" class="pay-icon">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/9/9f/Hipercard_logo.svg" alt="Hipercard" class="pay-icon">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/4/4c/Elo_card_logo.svg" alt="Elo" class="pay-icon">
+            </div>
+        </div>
+    </section>
+
+    <!-- Sessão 2: Tópicos -->
+    <section class="topics" id="topics">
+        <div class="topics-img">
+            <img src="imagens/crianda-brincando.png" alt="Crianças brincando" class="circle-img">
+        </div>
+        <div class="topics-content">
+            <h2>Por que cuidar da saúde infantil?</h2>
+            <ul>
+                <li>
+                    <strong>Alimentação equilibrada:</strong> Texto genérico sobre alimentação saudável para crianças.
+                </li>
+                <li>
+                    <strong>Desenvolvimento:</strong> Texto genérico sobre desenvolvimento infantil.
+                </li>
+                <li>
+                    <strong>Prevenção:</strong> Texto genérico sobre prevenção de doenças.
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Sessão 3: Promoção -->
+    <section class="promo" id="promo">
+        <div class="promo-content">
+            <h2>Pegue essa promoção!</h2>
+            <p class="alert">Vai esgotar! Últimas vagas!</p>
+            <div class="price-box">
+                <span class="old-price">R$ 97,00</span>
+                <span class="new-price">R$ 39,90</span>
+            </div>
+            <button onclick="window.open('https://externo.com/compra','_blank')" class="promo-btn">
+                GARANTIR MEU GUIA COM DESCONTO
+            </button>
+        </div>
+    </section>
+
+    <!-- Sessão 4: Contato -->
+    <section class="contact" id="contact">
+        <div class="contact-content">
+            <h2>Fale Conosco</h2>
+            <form>
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" name="nome" required>
+                <label for="email">E-mail:</label>
+                <input type="email" id="email" name="email" required>
+                <label for="mensagem">Mensagem:</label>
+                <textarea id="mensagem" name="mensagem" rows="4" required></textarea>
+                <button type="submit">Enviar</button>
+            </form>
+            <p class="contact-info">Ou envie um e-mail para: <a href="mailto:contato@saudeinfantil.com">contato@saudeinfantil.com</a></p>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
 </body>
 </html>
